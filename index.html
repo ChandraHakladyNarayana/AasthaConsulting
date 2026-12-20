@@ -82,6 +82,12 @@ textarea{min-height:120px;resize:vertical}
 #ok{grid-column:1/-1;margin:0;font-weight:600;color:var(--red)}
 @media(max-width:800px){.ct{grid-template-columns:1fr}}
 @media(max-width:480px){form{grid-template-columns:1fr}}
+.vmq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:clamp(40px,6vw,64px);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.vmq div{padding:28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.vmq h3{font-size:24px;margin-bottom:12px}
+.vmq h3::before{content:"";display:block;width:32px;height:6px;background:var(--red);margin-bottom:16px}
+.vmq p{margin:0;color:var(--mut)}
+@media(max-width:800px){.vmq{grid-template-columns:1fr}}
 footer{background:var(--band);color:#bdbdbd;padding:40px 0;font-size:14px}
 footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer b{color:#fff;font-stretch:112%;font-size:18px}
@@ -147,6 +153,11 @@ footer b{color:#fff;font-stretch:112%;font-size:18px}
     <p style="font-weight:600;margin-top:24px">Industries we serve</p>
     <div class="ind"><span>F&amp;B retail</span><span>Hospitality</span><span>Construction</span><span>Factory &amp; manufacturing</span><span>Transport &amp; logistics</span><span>Healthcare</span><span>Software &amp; technology</span></div>
   </div>
+</div>
+<div class="w vmq">
+  <div><h3>Vision</h3><p>To be the most trusted partner to leading organisations worldwide, providing a complete range of human resource consulting services.</p></div>
+  <div><h3>Mission</h3><p>To align each organisation's core objectives with the recruitment process, bringing in the right people who create a positive impact on its bottom line.</p></div>
+  <div><h3>Quality</h3><p>We start by understanding each client's business, culture, needs and processes in depth, so the quality of our service matches what they actually need.</p></div>
 </div></section>
 
 <section id="process"><div class="w">
